@@ -15,16 +15,16 @@ altura = float(input("Informe sua altura: ").replace(",","."))
 
 # processamento de dados
 imc = massa/(altura**2)
-print(f"IMC: {imc}")
-if imc <= 18.5:
-    print("Usuário está abaixo do peso")
+print(f"{nome}, seu IMC é: {imc:.2f}")
+if imc < 18.5:
+    print(f"{nome} está abaixo do peso")
 elif imc < 25:
-    print("Usuário está acima do peso")
+    print(f"{nome} está no peso ideal")
 elif imc < 30:
-    print("Usuário está acima do peso")
+    print(f"{nome} está acima do peso")
 elif imc < 35:
-    print("Usuário está obeso")
+    print(f"{nome} está obeso")
 elif imc < 40:
-    print("Usuário está com obesidade nível 2")
+    print(f"{nome} está com obesidade nível 2")
 else:
-    print("Usuário está com obesidade morbita")
+    print(f"{nome} está com obesidade morbita")
